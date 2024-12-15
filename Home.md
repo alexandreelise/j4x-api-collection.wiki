@@ -16,14 +16,14 @@ Follow the instructions (You should fork the collection in your own postman work
 You should now have a new collection of endpoints in Postman
 Click on the collection, then on the ... on the right of the collection to open the settings for the collection
 Set your own values for Authentication and Variables per the steps below
-Test a generic GET request from the list to then confirm your authentication is working and your base_url and base_path is set correctly.
+Test a generic GET request from the list to then confirm your authentication is working and your `base_url` and `base_path` is set correctly.
 
 ## Authentication
 Authentication is done using a Joomla API Token. To get the token, go to your Super User profile in your Joomla 4 Installation and activate then copy the API key. In Postman, edit the Collection and then click on the Authorization tab.
-Select Type = "API Key"
-For the Key field, enter "X-Joomla-Token"
+Select Type = `API Key`
+For the Key field, enter `X-Joomla-Token`
 In the Value field, paste your Joomla API Token
-For the Add To field, leave the value as "Header"
+For the Add To field, leave the value as `Header`
 Click Update to save the settings or click on Variables tab to modify your Base Path variable.
 
 If you prefer a video about how to set up your Joomla API Token here is one:
@@ -39,4 +39,4 @@ Click on the variables tab.
 Add (or update) the base_url and base_path variable, setting the Initial Value field to the URL for your Joomla for installation.
 
 ## Documentation
-The Postman generated Api documentation of Joomla! 4 Webservices collection https://documenter.getpostman.com/view/7443864/2s9YywfKez
+[The Postman generated API documentation of Joomla! 4 Webservices collection](https://documenter.getpostman.com/view/7443864/2s9YywfKez)
