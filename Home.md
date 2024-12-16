@@ -38,5 +38,8 @@ Select Edit.
 Click on the variables tab.
 Add (or update) the base_url and base_path variable, setting the Initial Value field to the URL for your Joomla for installation.
 
+## Videos
+https://www.youtube.com/playlist?list=PLsg93PS_2NeL850YZFlAi1Eb7hwxETNkX
+
 ## Documentation
 [The Postman generated API documentation of Joomla! 4 Webservices collection](https://documenter.getpostman.com/view/7443864/2s9YywfKez)
